@@ -6,13 +6,13 @@
   "author": {
     "name": "ZEONS, Inc.",
     "email": "support@zeons.co.kr",
-    "url": "https://basic.ezrems.com/about/company"
+    "url": "https://ezrems-basic.pages.dev/about/company"
   },
-  "homepage": "https://basic.ezrems.com/",
+  "homepage": "https://ezrems-basic.pages.dev/",
   "repository": "https://github.com/zeonsinc-public/ezrems-basic-claude-plugin",
   "documentationUrl": "https://mcp-basic.ezrems.com/guide",
-  "supportUrl": "https://basic.ezrems.com/about/company",
-  "privacyPolicyUrl": "https://basic.ezrems.com/about/privacy",
-  "termsOfServiceUrl": "https://basic.ezrems.com/about/terms",
+  "supportUrl": "https://ezrems-basic.pages.dev/about/company",
+  "privacyPolicyUrl": "https://ezrems-basic.pages.dev/about/privacy",
+  "termsOfServiceUrl": "https://ezrems-basic.pages.dev/about/terms",
   "keywords": ["ezrems-basic", "이지램스 베이직", "임대관리", "월세", "공실", "미납", "rental", "lease"]
 }
