@@ -1,6 +1,6 @@
 # 이지램스 베이직 for Claude
 
-이지램스 베이직을 Claude에 연결해 임대차 계약, 만료 예정, 공실, 미납과 월별 청구·수납을 조회하는 플러그인입니다. 임대인과 중개사처럼 직접 계약을 관리하는 회원을 위한 서비스입니다.
+임대인과 임대사업자를 위한 임대관리 플러그인입니다. 누구나 이지램스 베이직에 회원가입해 바로 시작할 수 있고, 계약을 등록하기 전에는 샘플로 체험할 수 있습니다. 임대주택·오피스텔·상가의 월세 수납과 미납, 계약 만기, 공실을 Claude에서 확인합니다. 계약을 직접 관리하는 중개사도 사용할 수 있습니다.
 
 [English](#english)
 
@@ -14,7 +14,8 @@
 
 ## 시작하기
 
-1. [이지램스 베이직](https://ezrems-basic.pages.dev/) 계정이 필요합니다.
+1. [이지램스 베이직](https://ezrems-basic.pages.dev/) 계정이 필요합니다. 처음이면 [회원가입](https://ezrems-basic.pages.dev/signup)을 먼저 해 주세요. 누구나 가입할 수 있습니다.
+   - 카카오나 Google로 가입했다면 베이직에 로그인한 뒤 내 정보의 [비밀번호](https://ezrems-basic.pages.dev/me?tab=password)에서 비밀번호를 먼저 정해 주세요. Claude 연결에는 이메일과 비밀번호가 필요합니다.
 2. 플러그인을 추가한 뒤 `ezrems-basic` 서버를 연결하고 베이직 이메일과 비밀번호로 로그인합니다.
 3. 처음에는 체험용 샘플 계약만 조회합니다. 직접 등록한 실제 계약도 보려면 로그인 화면에서 실제 계약 조회를 선택합니다.
 4. "내 샘플 계약의 임대 현황을 요약해 줘"라고 물어 연결을 확인합니다.
@@ -42,13 +43,13 @@
 
 ## English
 
-This plugin connects Claude to ezREMS Basic, a rental management service for landlords and real estate agents in Korea. It adds three skills:
+Rental property management for landlords in Korea. This plugin connects Claude to ezREMS Basic, a service that landlords and real estate agents use to manage leases and rent. It adds three skills:
 
 - **rental-overview** summarizes leases, upcoming expirations and vacant units.
 - **unpaid-check** separates overdue principal from late fees and drafts a reminder for you to review.
 - **monthly-collection** compares monthly billing, collections and cash received.
 
-**Requirements.** You need an ezREMS Basic account. Connect the `ezrems-basic` server and sign in with your email and password. Only sample leases are available until you choose to include your own leases on the sign-in page.
+**Requirements.** You need an ezREMS Basic account. Anyone can [sign up](https://ezrems-basic.pages.dev/signup). If you signed up with Kakao or Google, sign in to ezREMS Basic and [set a password](https://ezrems-basic.pages.dev/me?tab=password) first. Connect the `ezrems-basic` server and sign in with your email and password. Only sample leases are available until you choose to include your own leases on the sign-in page.
 
 **Data handling.** The plugin connects only to `https://mcp-basic.ezrems.com/mcp` and contains no program code. Tool calls send search terms, periods and dataset choices to ezREMS Basic. Results are returned to your Claude conversation and can include building names, unit numbers, lease dates, deposits, rent, fees, overdue amounts and payment totals. Tenant names, contact details and bank accounts are not returned. You sign in again when a connection expires, and you can remove it at any time.
 

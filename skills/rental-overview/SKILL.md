@@ -1,6 +1,6 @@
 ---
 name: rental-overview
-description: 이지램스 베이직에 등록한 임대차 계약의 현황, 만료 예정 계약, 공실을 정리합니다. 내 임대 현황, 곧 끝나는 계약, 빈 호실을 물을 때 사용합니다. Summarizes leases, upcoming expirations and vacant units in an ezREMS Basic account.
+description: 내 임대주택, 오피스텔, 상가의 임대관리 현황을 정리합니다. 이지램스 베이직에 등록한 임대차 계약, 만료 예정 계약, 공실을 보여 줍니다. 임대관리나 부동산 자산관리 현황, 계약 만기와 재계약 준비, 빈 방이나 빈 호실을 물을 때 사용합니다. Summarizes a landlord's rental properties in ezREMS Basic: leases, upcoming expirations and vacant units.
 ---
 
 # 임대 현황과 만료·공실

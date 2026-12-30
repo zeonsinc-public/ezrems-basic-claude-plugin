@@ -1,6 +1,6 @@
 ---
 name: unpaid-check
-description: 이지램스 베이직의 미납 임대료를 원금과 연체료로 나눠 확인하고, 요청하면 임차인에게 보낼 안내문 초안을 씁니다. 미납, 연체, 밀린 월세를 물을 때 사용합니다. Reviews overdue rent and late fees in ezREMS Basic and drafts a reminder without sending it.
+description: 월세와 관리비가 밀린 호실을 찾아 원금과 연체료로 나누고, 요청하면 임차인에게 보낼 안내문 초안을 씁니다. 이지램스 베이직에 등록한 계약의 미납, 연체, 밀린 월세를 물을 때 사용합니다. Finds overdue rent and late fees in ezREMS Basic and drafts a tenant reminder without sending it.
 ---
 
 # 미납 확인

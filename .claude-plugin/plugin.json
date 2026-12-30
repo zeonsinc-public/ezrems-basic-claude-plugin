@@ -1,8 +1,8 @@
 {
   "name": "ezrems-basic",
   "displayName": "이지램스 베이직",
-  "version": "1.0.0",
-  "description": "이지램스 베이직 계정의 임대차 계약, 만료 예정, 공실, 미납과 월별 청구·수납을 Claude에서 조회합니다. Review leases, vacancies, overdue rent and monthly collections in your ezREMS Basic account.",
+  "version": "1.1.0",
+  "description": "임대인과 임대사업자를 위한 임대관리 플러그인입니다. 누구나 이지램스 베이직에 회원가입해 바로 시작할 수 있고, 계약을 등록하기 전에는 샘플로 체험할 수 있습니다. 임대주택·오피스텔·상가의 월세 수납과 미납, 계약 만기, 공실을 Claude에서 확인하고 미납 안내문 초안을 씁니다. Rental property management for landlords in Korea: check rent collection, overdue rent, lease expirations and vacancies. Anyone can sign up for ezREMS Basic and try it with sample leases.",
   "author": {
     "name": "ZEONS, Inc.",
     "email": "support@zeons.co.kr",
@@ -14,5 +14,5 @@
   "supportUrl": "https://ezrems-basic.pages.dev/about/company",
   "privacyPolicyUrl": "https://ezrems-basic.pages.dev/about/privacy",
   "termsOfServiceUrl": "https://ezrems-basic.pages.dev/about/terms",
-  "keywords": ["ezrems-basic", "이지램스 베이직", "임대관리", "월세", "공실", "미납", "rental", "lease"]
+  "keywords": ["이지램스 베이직", "ezrems-basic", "임대관리", "임대주택", "부동산 자산관리", "임대인", "임대사업자", "월세", "미납", "공실", "오피스텔", "상가", "property-management", "rental", "landlord", "lease", "rent-collection"]
 }
