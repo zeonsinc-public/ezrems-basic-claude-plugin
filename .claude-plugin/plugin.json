@@ -1,0 +1,18 @@
+{
+  "name": "ezrems-basic",
+  "displayName": "이지램스 베이직",
+  "version": "1.0.0",
+  "description": "이지램스 베이직 계정의 임대차 계약, 만료 예정, 공실, 미납과 월별 청구·수납을 Claude에서 조회합니다. Review leases, vacancies, overdue rent and monthly collections in your ezREMS Basic account.",
+  "author": {
+    "name": "ZEONS, Inc.",
+    "email": "support@zeons.co.kr",
+    "url": "https://basic.ezrems.com/about/company"
+  },
+  "homepage": "https://basic.ezrems.com/",
+  "repository": "https://github.com/zeonsinc-public/ezrems-basic-claude-plugin",
+  "documentationUrl": "https://mcp-basic.ezrems.com/guide",
+  "supportUrl": "https://basic.ezrems.com/about/company",
+  "privacyPolicyUrl": "https://basic.ezrems.com/about/privacy",
+  "termsOfServiceUrl": "https://basic.ezrems.com/about/terms",
+  "keywords": ["ezrems-basic", "이지램스 베이직", "임대관리", "월세", "공실", "미납", "rental", "lease"]
+}
