@@ -1,6 +1,6 @@
 ---
 name: unpaid-check
-description: 월세 미납과 관리비 미납 호실을 찾아 원금과 연체료로 나누고, 요청하면 임차인에게 보낼 안내문 초안을 씁니다. 이지램스 베이직에 등록한 계약에서 밀린 월세, 월세 연체, 임대료 미납, 임대료 연체, 월세 체납, 미수금을 묻거나, 월세를 안 낸 세입자·입주자·입점사의 호실과 월세 독촉 문구를 물을 때 사용합니다. Finds overdue rent and late fees in ezREMS Basic and drafts a tenant reminder without sending it.
+description: 월세 미납과 관리비 미납 호실을 찾아 원금과 연체료로 나누고, 요청하면 임차인에게 보낼 안내문 초안을 씁니다. 이지램스 베이직에 등록한 계약에서 밀린 월세, 월세 연체, 월세 미납 확인, 원룸 월세 미납, 임대료 미납 관리, 임대료 연체, 월세 체납, 미수금을 묻거나, 월세를 안 낸 세입자·입주자·입점사의 호실과 월세 독촉 문구를 한국어로 물을 때 사용합니다. Finds overdue rent and late fees in ezREMS Basic and drafts a tenant reminder without sending it.
 ---
 
 # 미납 확인
