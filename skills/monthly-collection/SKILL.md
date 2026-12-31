@@ -1,6 +1,6 @@
 ---
 name: monthly-collection
-description: 임대인의 월별 임대료 청구액과 수납액, 실제 입금액을 비교합니다. 이지램스 베이직에 등록한 계약의 이번 달 월세 수입, 임대 수입, 관리비 수납, 월별 정산을 물을 때 사용합니다. Compares monthly rent billing, rent collection and cash received in ezREMS Basic.
+description: 임대인의 월별 임대료 청구액과 수납액, 실제 입금액을 비교합니다. 이지램스 베이직에 등록한 계약의 이번 달 월세 납부 현황, 월세 수입, 임대료 수납, 관리비 수납, 월별 정산을 물을 때 사용합니다. Compares monthly rent billing, rent payments collected and cash received in ezREMS Basic.
 ---
 
 # 월별 청구·수납
