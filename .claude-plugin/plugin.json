@@ -1,8 +1,8 @@
 {
   "name": "ezrems-basic",
-  "displayName": "이지램스 베이직",
-  "version": "1.1.4",
-  "description": "월세 관리 프로그램 이지램스 베이직을 Claude에서 사용합니다. 한국 임대인과 임대사업자를 위한 한국어 서비스로, 임대료 관리와 부동산 자산관리를 돕습니다. 원룸 월세 관리, 오피스텔 월세 관리, 상가 임대료 관리, 사무실과 임대주택 관리에 사용합니다. 월세 확인과 임대료 납부, 임차인 월세 수납 현황, 월세 미납 관리와 연체료, 계약 만기, 공실을 살펴보고 미납 안내문 초안을 씁니다. 누구나 가입해 바로 시작하고, 계약을 등록하기 전에는 샘플로 체험할 수 있습니다. Korean-language rental property management for landlords in Korea: rent payment tracking, rent collection, overdue rent, tenant leases, expirations and vacancies. Anyone can sign up for ezREMS Basic and try sample leases.",
+  "displayName": "이지램스 베이직 (Real Estate & Property Management)",
+  "version": "1.1.5",
+  "description": "월세 관리 프로그램 이지램스 베이직을 Claude에서 사용합니다. 한국 임대인과 임대사업자를 위한 한국어 서비스로, 임대료 관리와 부동산 자산관리를 돕습니다. 원룸 월세 관리, 오피스텔 월세 관리, 상가 임대료 관리, 사무실과 임대주택 관리에 사용합니다. 월세 확인과 임대료 납부, 임차인 월세 수납 현황, 월세 미납 관리와 연체료, 계약 만기, 공실을 살펴보고 미납 안내문 초안을 씁니다. 누구나 가입해 바로 시작하고, 계약을 등록하기 전에는 샘플로 체험할 수 있습니다. Korean-language real estate and rental property management for landlords in Korea: rent payment tracking, rent collection, overdue rent, tenant leases, expirations and vacancies. Anyone can sign up for ezREMS Basic and try sample leases.",
   "author": {
     "name": "ZEONS, Inc.",
     "email": "support@zeons.co.kr",
